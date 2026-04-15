@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snow Valley - Location</title>
+    <link rel="icon" type="image/png" href="img/faviconico.png">
+    <link rel="stylesheet" href="css/main.css"> 
+    <link rel="stylesheet" href="css/location.css"> 
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" />
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-logo" onclick="location.href='index.html'">Snow Valley</h1>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="main.html">Resort</a></li>
+                <li><a href="stay.html">Stay</a></li>
+                <li><a href="location.html" class="active">Location</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero location-hero">
+        <div class="hero-text">
+            <h2>Easy Access</h2>
+            <p>언제 어디서든 편리하게, 스노우 밸리로 오는 길을 안내합니다.</p>
+        </div>
+    </header>
+
+    <section class="section transport-details">
+        <h3 class="section-title">Way to Come</h3>
+        <p class="section-desc">서울에서 1시간 내외, 대중교통과 셔틀버스로 쉽고 빠르게 방문하세요.</p>
+        
+        <div class="trans-grid">
+            <div class="trans-item" id="locCar">
+                <div class="trans-img-box">
+                    <img src="img/main08.jpg" alt="자가용">
+                </div>
+                <div class="trans-info">
+                    <h4>By Car</h4>
+                    <p>수도권 기준 약 60분 소요</p>
+                    <p class="detail">무료 주차장 3,000대 수용 가능</p>
+                </div>
+            </div>
+
+            <div class="trans-item" id="locShuttle">
+                <div class="trans-img-box">
+                    <img src="img/main07.jpg" alt="셔틀버스">
+                </div>
+                <div class="trans-info">
+                    <h4>Shuttle Bus</h4>
+                    <p>주요 거점(서울/경기) 무료 운행</p>
+                    <p class="detail">시즌 중 매일 15분 간격 배차</p>
+                </div>
+            </div>
+
+            <div class="trans-item" id="locTrain">
+                <div class="trans-img-box">
+                    <img src="img/main06.jpg" alt="기차">
+                </div>
+                <div class="trans-info">
+                    <h4>Train (KTX)</h4>
+                    <p>스노우 밸리역 하차 후 셔틀 5분</p>
+                    <p class="detail">청량리역 기준 45분 소요</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section map-section">
+        <h3 class="section-title">Location Map</h3>
+        <p class="section-desc">강원도 평창군 눈꽃면 소금길 123 (스노우밸리 리조트)</p>
+        <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d101373.91428383377!2d128.526279975791!3d37.67425103444265!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x35639454178659d1%3A0x6b80175b6d510f8!2z7Zmp7KC166as7KGw7E!5e0!3m2!1sko!2skr!4v1713158000000!5m2!1sko!2skr" 
+            width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <section class="section shuttle-schedule">
+        <h3 class="section-title">Shuttle Schedule</h3>
+        <p class="section-desc">서울 및 수도권 주요 거점에서 무료 셔틀버스를 이용하실 수 있습니다.</p>
+        <div class="schedule-table-box">
+            <table class="schedule-table">
+                <thead>
+                    <tr>
+                        <th>노선</th>
+                        <th>출발지</th>
+                        <th>오전행</th>
+                        <th>오후행</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>서울선</td>
+                        <td>잠실역 4번 출구</td>
+                        <td>07:30</td>
+                        <td>10:00</td>
+                    </tr>
+                    <tr>
+                        <td>경기선</td>
+                        <td>수원역 10번 출구</td>
+                        <td>07:00</td>
+                        <td>09:30</td>
+                    </tr>
+                    <tr>
+                        <td>인천선</td>
+                        <td>부평역 광장</td>
+                        <td>06:30</td>
+                        <td>09:00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="shuttle-notice">* 시즌 중 매일 운행하며, 예약은 모바일 앱을 통해 가능합니다.</p>
+    </section>
+
+    <div id="locModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <img id="modalImg" src="" alt="상세이미지">
+            <div class="modal-text">
+                <h3 id="modalTitle">제목</h3>
+                <p id="modalDesc">설명글이 들어가는 자리입니다.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-info">
+                <h2 class="footer-logo">Snow Valley</h2>
+                <p>강원도 평창군 눈꽃면 소금길 123 (스노우밸리 리조트)</p>
+                <p>사업자등록번호: 123-45-67890 | 대표자: 임형준</p>
+                <p>고객센터: 1588-0000 (09:00 ~ 18:00)</p>
+            </div>
+            <div class="footer-sns">
+                <a href="#">Instagram</a>
+                <a href="#">YouTube</a>
+                <a href="#">Facebook</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Snow Valley. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/location.js"></script>
+</body>
+</html>

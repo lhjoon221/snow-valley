@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snow Valley - Resort Info</title>
+    <link rel="icon" type="image/png" href="img/faviconico.png">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" />
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-logo" onclick="location.href='index.html'">Snow Valley</h1>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="main.html" class="active">Resort</a></li>
+                <li><a href="stay.html">Stay</a></li>
+                <li><a href="location.html">Location</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-text">
+            <h2>Ski & Snowboard</h2>
+            <p>전국 최고의 설질을 자랑하는 스노우 밸리입니다.</p>
+        </div>
+    </header>
+
+    <section class="section resort-details">
+        <h3 class="section-title">Resort Details</h3>
+        <p class="section-desc">초보자부터 상급자까지 모두를 위한 최적의 슬로프를 경험해보세요.</p>
+        
+        <div class="resort-grid">
+            <div class="resort-card" id="cardSlopes">
+                <img src="img/main02.jpg" alt="슬로프 안내">
+                <div class="badge-box">
+                    <span class="badge beginner">초급</span>
+                    <span class="badge expert">상급</span>
+                </div>
+                <h4>Slopes 안내</h4>
+                <p>12개의 다양한 난이도 코스</p>
+            </div>
+
+            <div class="resort-card" id="cardLift">
+                <img src="img/main05.jpg" alt="리프트">
+                <div class="badge-box">
+                    <span class="badge info">운영중</span>
+                </div>
+                <h4>Lift & Gondola</h4>
+                <p>대기 없는 최신식 리프트 시설</p>
+            </div>
+
+            <div class="resort-card" id="cardRental">
+                <img src="img/main13.jpg" alt="렌탈샵">
+                <div class="badge-box">
+                    <span class="badge premium">Premium</span>
+                </div>
+                <h4>Rental Shop</h4>
+                <p>매 시즌 관리되는 최신 장비</p>
+            </div>
+
+            <div class="resort-card" id="cardSled">
+                <img src="img/main14.jpg" alt="눈썰매장">
+                <div class="badge-box">
+                    <span class="badge family">Family</span>
+                </div>
+                <h4>Snow Sled</h4>
+                <p>온 가족이 즐기는 눈썰매장</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section programs">
+        <h3 class="section-title">Lesson & Rental</h3>
+        <p class="section-desc">전문적인 교육과 최상의 장비로 안전한 라이딩을 시작하세요.</p>
+        <div class="program-container">
+            <div class="program-card">
+                <div class="program-icon">⛷️</div>
+                <h4>전문 강습</h4>
+                <p>기초부터 상급 테크닉까지, 국가대표 출신 강사진이 체계적으로 교육합니다.</p>
+                <ul class="program-list">
+                    <li>1:1 개인 레슨</li>
+                    <li>어린이 스키 학교</li>
+                    <li>단체/기업 연수</li>
+                </ul>
+            </div>
+            <div class="program-card">
+                <div class="program-icon">🏂</div>
+                <h4>프리미엄 렌탈</h4>
+                <p>매 시즌 교체되는 최신형 버튼(Burton) 장비와 프리미엄 의류를 제공합니다.</p>
+                <ul class="program-list">
+                    <li>신상 장비 렌탈</li>
+                    <li>전문 왁싱/수리</li>
+                    <li>시즌 보관함 운영</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="section reviews">
+        <h3 class="section-title">Reviews</h3>
+        <p class="section-desc">스노우 밸리를 방문하신 고객님들의 생생한 후기입니다.</p>
+        <div class="review-grid">
+            <div class="review-item">
+                <div class="stars">★★★★★</div>
+                <p>"설질이 정말 좋고 슬로프 관리가 예술이네요. 주말인데도 리프트 대기가 짧아서 좋았습니다."</p>
+                <span class="reviewer">- 김*현 고객님 -</span>
+            </div>
+            <div class="review-item">
+                <div class="stars">★★★★★</div>
+                <p>"아이들과 함께 눈썰매장을 이용했는데 안전 요원분들이 친절하셔서 안심하고 즐겼어요."</p>
+                <span class="reviewer">- 박*서 고객님 -</span>
+            </div>
+        </div>
+    </section>
+
+    <div id="resortModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <img id="modalImg" src="" alt="상세이미지">
+            <div class="modal-text">
+                <h3 id="modalTitle">제목</h3>
+                <p id="modalDesc">설명글이 들어가는 자리입니다.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-info">
+                <h2 class="footer-logo">Snow Valley</h2>
+                <p>강원도 평창군 눈꽃면 소금길 123 (스노우밸리 리조트)</p>
+                <p>사업자등록번호: 123-45-67890 | 대표자: 임형준</p>
+                <p>고객센터: 1588-0000 (09:00 ~ 18:00)</p>
+            </div>
+            <div class="footer-sns">
+                <a href="#">Instagram</a>
+                <a href="#">YouTube</a>
+                <a href="#">Facebook</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Snow Valley. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

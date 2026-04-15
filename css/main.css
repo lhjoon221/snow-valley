@@ -1,0 +1,351 @@
+@charset "utf-8";
+
+/* 1. 기본 설정 (Reset) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Pretendard', sans-serif;
+    color: #333;
+    line-height: 1.6;
+    padding-top: 70px; 
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+li {
+    list-style: none;
+}
+
+/* 2. 상단 네비게이션 (Navbar) */
+.navbar {
+    width: 100%;
+    height: 70px;
+    background-color: #2D3E6B;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+}
+
+.nav-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.nav-logo {
+    color: #F3E091;
+    font-size: 1.5rem;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 30px;
+    transition: 0.3s;
+}
+
+.nav-menu a {
+    color: white;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-menu a:hover, 
+.nav-menu a.active {
+    color: #F3E091;
+}
+
+.menu-toggle {
+    display: none;
+    cursor: pointer;
+}
+
+.menu-toggle .bar {
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px auto;
+    background-color: white;
+    transition: 0.3s;
+}
+
+/* 3. 섹션 공통 스타일 (Hero & Section) */
+.hero {
+    height: 400px;
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('../img/main03.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-text h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.section {
+    padding: 80px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #2D3E6B;
+    font-weight: 800;
+}
+
+.section-desc {
+    font-size: 1.1rem;
+    color: #666;
+    margin-bottom: 50px;
+}
+
+/* 4. 카드 및 그리드 레이아웃 */
+.resort-grid, 
+.program-container, 
+.review-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.resort-card {
+    width: 250px;
+    cursor: pointer;
+}
+
+.resort-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    margin-bottom: 15px;
+}
+
+.resort-card h4 {
+    font-size: 1.2rem;
+    color: #2D3E6B;
+    margin-bottom: 5px;
+}
+
+.program-card {
+    flex: 1;
+    min-width: 300px;
+    max-width: 500px;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    text-align: left;
+}
+
+.review-item {
+    flex: 1;
+    min-width: 300px;
+    max-width: 550px;
+    padding: 30px;
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.stars {
+    color: #F1C40F;
+    margin-bottom: 15px;
+}
+
+/* 5. 뱃지 및 모달 */
+.badge-box {
+    margin: 15px 0 5px;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.badge {
+    padding: 4px 12px;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #fff;
+}
+
+.beginner { background-color: #2ecc71; }
+.expert { background-color: #e74c3c; }
+.info { background-color: #3498db; }
+.premium { background-color: #f1c40f; }
+.family { background-color: #9b59b6; }
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.85);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal-content {
+    background-color: #fff;
+    width: 90%;
+    max-width: 650px;
+    border-radius: 25px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+    animation: modalPop 0.4s ease-out;
+}
+
+@keyframes modalPop {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+.close-btn {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    font-size: 35px;
+    cursor: pointer;
+    color: #fff;
+}
+
+#modalImg {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.modal-text {
+    padding: 40px;
+}
+
+/* 6. 하단 영역 (Footer) */
+.footer {
+    background-color: #1a2544;
+    color: #fff;
+    padding: 60px 20px 30px;
+    margin-top: 100px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.footer-info h2 {
+    color: #f3e091;
+    margin-bottom: 15px;
+}
+
+.footer-info p {
+    font-size: 0.9rem;
+    color: #bdc3c7;
+    margin-bottom: 5px;
+}
+
+.footer-sns {
+    display: flex;
+    gap: 20px;
+}
+
+.footer-sns a {
+    color: #f3e091;
+    font-weight: 600;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.1);
+    margin-top: 40px;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 0.8rem;
+    color: #7f8c8d;
+}
+
+/* 7. 모바일 대응 (Galaxy 430px) */
+@media (max-width: 430px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-menu {
+        position: absolute;
+        top: 70px;
+        left: -100%;
+        flex-direction: column;
+        background-color: #2D3E6B;
+        width: 100%;
+        padding: 20px 0;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    .nav-menu.active {
+        left: 0;
+    }
+
+    .nav-menu li {
+        margin: 15px 0;
+    }
+
+    /* 햄버거 메뉴 애니메이션 */
+    #mobile-menu.is-active .bar:nth-child(2) { opacity: 0; }
+    #mobile-menu.is-active .bar:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+    #mobile-menu.is-active .bar:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+
+    .hero-text h2 {
+        font-size: 1.8rem;
+    }
+
+    .resort-card, 
+    .program-card, 
+    .review-item {
+        width: 100%;
+        min-width: 100%;
+    }
+
+    .footer-container, 
+    .footer-info, 
+    .footer-sns {
+        justify-content: center;
+        text-align: center;
+    }
+
+    #modalImg {
+        height: 250px;
+    }
+}

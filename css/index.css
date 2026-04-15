@@ -1,0 +1,79 @@
+@charset "utf-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. 배경 및 폰트 설정 */
+body {
+    font-family: 'Pretendard', sans-serif;
+    background-color: #2D3E6B; 
+    color: white;
+    overflow: hidden;
+}
+
+/* 3. 레이아웃 (가운데 정렬) */
+.intro {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* 4. 캐릭터 이미지 */
+.char-img {
+    width: 150px;
+    margin-bottom: 25px;
+}
+
+/* 5. 로고와 설명 */
+.logo {
+    font-size: 3.5rem;
+    font-weight: 800;
+    margin-bottom: 15px;
+    letter-spacing: -1px;
+}
+
+.description {
+    font-size: 1.4rem;
+    line-height: 1.5;
+    margin-bottom: 60px;
+    font-weight: 300;
+    opacity: 0.9;
+}
+
+/* 6. 시작하기 버튼 (피그마 노란색) */
+.start-btn {
+    background-color: #F3E091; 
+    color: #2D3E6B;
+    border: none;
+    padding: 18px 80px;
+    font-size: 1.6rem;
+    font-weight: 700;
+    border-radius: 40px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.start-btn:hover {
+    transform: translateY(-5px);
+    background-color: #ffe8a1;
+}
+
+/* 7. 모바일 */
+@media (max-width: 430px) {
+    .logo { 
+        font-size: 2.5rem; 
+    }
+    .description { 
+        font-size: 1.1rem; 
+    }
+    .start-btn { 
+        padding: 15px 60px; 
+        font-size: 1.3rem; 
+    }
+}

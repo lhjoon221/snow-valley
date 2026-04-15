@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snow Valley - Stay & Package</title>
+    <link rel="icon" type="image/png" href="img/faviconico.png">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/stay.css"> 
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" />
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-logo" onclick="location.href='index.html'">Snow Valley</h1>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="main.html">Resort</a></li>
+                <li><a href="stay.html" class="active">Stay</a></li>
+                <li><a href="location.html">Location</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero stay-hero">
+        <div class="hero-text">
+            <h2>Premium Relaxation</h2>
+            <p>설원 위의 낭만을 더해줄 아늑한 휴식 공간을 만나보세요.</p>
+        </div>
+    </header>
+
+    <section class="section stay-details">
+        <h3 class="section-title">Stay & Package</h3>
+        <p class="section-desc">최고급 호텔부터 가족형 라운지까지, 완벽한 휴식을 제공합니다.</p>
+        
+        <div class="stay-grid">
+            <div class="stay-item" id="stayHotel">
+                <img src="img/main09.jpg" alt="그랜드 호텔">
+                <div class="stay-info">
+                    <h4>Grand Hotel</h4>
+                    <p>설경이 한눈에 들어오는 최고급 스위트 객실</p>
+                </div>
+            </div>
+
+            <div class="stay-item" id="stayLodge">
+                <img src="img/main10.jpg" alt="마운틴 로지">
+                <div class="stay-info">
+                    <h4>Mountain Lodge</h4>
+                    <p>가족, 친구와 함께 즐기는 프라이빗한 별장형 숙소</p>
+                </div>
+            </div>
+
+            <div class="stay-item" id="stayDining">
+                <img src="img/main12.jpg" alt="레스토랑">
+                <div class="stay-info">
+                    <h4>Dining & Lounge</h4>
+                    <p>특급 셰프가 선사하는 다채로운 요리와 휴식</p>
+                </div>
+            </div>
+
+            <div class="stay-item" id="staySpa">
+                <img src="img/main15.jpg" alt="스파">
+                <div class="stay-info">
+                    <h4>Well-being Spa</h4>
+                    <p>피로를 풀어주는 따뜻한 스파와 사우나 시설</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section facilities">
+        <h3 class="section-title">Facilities</h3>
+        <p class="section-desc">리조트 내 다양한 편의시설로 여행의 즐거움을 더하세요.</p>
+        <div class="facility-container">
+            <div class="fac-box">
+                <div class="fac-icon">🛒</div>
+                <h4>편의점 & 마트</h4>
+                <p>24시간 운영되는 편의시설</p>
+            </div>
+            <div class="fac-box">
+                <div class="fac-icon">🎾</div>
+                <h4>스포츠 라운지</h4>
+                <p>당구, 탁구 등 실내 스포츠</p>
+            </div>
+            <div class="fac-box">
+                <div class="fac-icon">👶</div>
+                <h4>키즈 존</h4>
+                <p>아이들을 위한 안전 놀이방</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section local-guide">
+        <div class="guide-content">
+            <h3 class="section-title">Local Guide</h3>
+            <p class="section-desc">스노우 밸리 스탭이 직접 추천하는 주변 맛집 & 명소</p>
+            <div class="guide-grid">
+                <div class="guide-card">
+                    <div class="guide-tag">추천 맛집</div>
+                    <h4>🍴 명가 황태해장국</h4>
+                    <p>스키 타고 난 후 뜨끈한 국물, 차량 5분 거리</p>
+                </div>
+                <div class="guide-card">
+                    <div class="guide-tag">추천 카페</div>
+                    <h4>☕ 카페 설원</h4>
+                    <p>슬로프가 한눈에 보이는 뷰 맛집, 리조트 2층</p>
+                </div>
+                <div class="guide-card">
+                    <div class="guide-tag">추천 명소</div>
+                    <h4>🌲 대관령 양떼목장</h4>
+                    <p>겨울왕국 같은 설경 명소, 차량 15분 거리</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="stayModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <img id="modalImg" src="" alt="상세이미지">
+            <div class="modal-text">
+                <h3 id="modalTitle">제목</h3>
+                <p id="modalDesc">설명글이 들어가는 자리입니다.</p>
+            </div>
+        </div>
+    </div>
+
+   <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-info">
+                <h2 class="footer-logo">Snow Valley</h2>
+                <p>강원도 평창군 눈꽃면 소금길 123 (스노우밸리 리조트)</p>
+                <p>사업자등록번호: 123-45-67890 | 대표자: 임형준</p>
+                <p>고객센터: 1588-0000 (09:00 ~ 18:00)</p>
+            </div>
+            <div class="footer-sns">
+                <a href="#">Instagram</a>
+                <a href="#">YouTube</a>
+                <a href="#">Facebook</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Snow Valley. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/stay.js"></script>
+</body>
+</html>
